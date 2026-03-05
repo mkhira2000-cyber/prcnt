@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #000;
+    overflow-x: hidden;
+}
+
+#preloader {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loader-logo {
+    color: #fff;
+    font-size: 38px;
+    font-weight: 800;
+    animation: nabd 1.5s infinite;
+}
+
+@keyframes nabd {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+.fade-out {
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.8s;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    background: #000;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+}
+
+.nav-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Small text */
+
+.hero-small {
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 10px;
+    opacity: 0;
+}
+
+
+/* Big main text */
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 15px;
+    opacity: 0;
+}
+
+
+/* Subtitle */
+
+.hero-sub {
+    font-size: 16px;
+    color: #666;
+    max-width: 500px;
+    margin-bottom: 25px;
+    opacity: 0;
+}
+
+
+/* Button */
+
+.hero-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #1e90ff, #00c6ff);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    opacity: 0;
+    transition: transform 0.2s ease;
+}
+
+.hero-btn:hover {
+    transform: scale(1.05);
+}
+
+.container {
+    text-align: center;
+}
+
+.main-image {
+    width: 411px;
+    height: 260px;
+    object-fit: contain;
+    /* keeps image proportions */
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.text-container {
+    font-size: 32px;
+    color: #38bdf8;
+    height: 40px;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 100px auto 0;
+    position: relative;
+    padding: 0 20px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 0;
+    position: relative;
+}
+
+.feature.reverse {
+    flex-direction: row-reverse;
+}
+
+.step-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    top: 0;
+}
+
+.circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #f2f2f2;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    color: #999;
+    margin-top: 20px;
+    transition: 0.4s;
+}
+
+.line {
+    width: 3px;
+    height: 100%;
+    background: #f2f2f2;
+    position: absolute;
+    top: 20px;
+    z-index: 1;
+    background-image: linear-gradient(to bottom, #2f80ed, #27ae60);
+    background-repeat: no-repeat;
+    background-size: 100% 0%;
+    transition: 0.5s;
+}
+
+.line-none {
+    display: none !important;
+}
+
+.image-box {
+    width: 45%;
+}
+
+.image-wrapper {
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.parallax-img {
+    width: 100%;
+    display: block;
+}
+
+.text-content {
+    width: 45%;
+}
+
+.text-content h2 {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.text-content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.gradient-banner {
+    background: linear-gradient(135deg, #27ae60, #2f80ed);
+    padding: 80px 20px;
+    text-align: center;
+    color: #fff;
+    border-radius: 0 0 40px 40px;
+}
+
+.partners-area {
+    padding: 60px 20px;
+    text-align: center;
+    background: #fff;
+}
+
+.partners-area p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.partners-logos-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    opacity: 0.5;
+    filter: grayscale(1);
+}
+
+.partners-logos-row img {
+    height: 25px;
+}
+
+.footer-site {
+    padding: 80px 5% 40px;
+    background: #fff;
+    border-top: 1px solid #eee;
+}
+
+.footer-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.f-brand .footer-logo {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.f-brand p {
+    color: #999;
+    font-size: 12px;
+}
+
+.f-links {
+    display: flex;
+    gap: 60px;
+    flex: 1;
+    justify-content: center;
+}
+
+.f-col h3 {
+    font-size: 12px;
+    color: #999;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.f-col a {
+    display: block;
+    color: #000;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.f-col i {
+    width: 20px;
+}
+
+.f-apps {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.f-apps img {
+    height: 40px;
+}
+
+@media (max-width: 992px) {
+    .menu-toggle {
+        display: block;
+    }
+    .nav-links {
+        position: fixed;
+        top: 80px;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background: #000;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 40px;
+        transition: 0.4s;
+    }
+    .nav-links.active {
+        right: 0;
+    }
+    .feature,
+    .feature.reverse {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 60px;
+        text-align: left;
+    }
+    .image-box,
+    .text-content {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .step-container {
+        left: 20px;
+        transform: none;
+    }
+    .f-links {
+        flex-direction: column;
+        gap: 30px;
+        justify-content: flex-start;
+    }
+    .f-apps {
+        flex-direction: row;
+    }
+}
